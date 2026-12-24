@@ -28,6 +28,10 @@ h1{font-weight:400;font-size:38px;line-height:1.1;text-align:center;margin:8px 0
 h2.seksjon{font-weight:400;font-size:24px;margin:34px 0 10px}
 .pdf{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e2d9cc;border-radius:10px;padding:13px 16px;margin:9px 0}
 .pdf .t{display:block;font-size:19px} .pdf .b{display:block;font-size:15px;color:#6d625a}
+.film{display:block;position:relative;border-radius:10px;overflow:hidden;margin:14px 0 10px;text-decoration:none;color:#fff;background:#241d15}
+.film img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.film .t{position:absolute;left:0;right:0;bottom:0;padding:54px 16px 13px;background:linear-gradient(transparent,rgba(20,14,8,.88));font-size:21px;line-height:1.25}
+.film .b{display:block;font-size:15px} .film svg{position:absolute;left:50%;top:42%;width:66px;margin:-33px 0 0 -33px}
 .snart{background:#f1ece4;border:1px dashed #c9bdac;border-radius:10px;padding:13px 16px;margin:9px 0;color:#6d625a}
 .snart b{color:#2b2522;font-weight:400;font-size:19px;display:block}
 footer{font-size:13px;color:#8a7f75;font-style:italic;margin-top:36px;text-align:center}
@@ -48,12 +52,17 @@ footer{font-size:13px;color:#8a7f75;font-style:italic;margin-top:36px;text-align
 <a class="knapp les" href="historien.html">Les trekkspillet</a>
 <a class="knapp tre" href="kart.html">Se kartene</a>
 
+<h2 class="seksjon">Film og slektstre</h2>
+<a class="film" href="film.html"><img src="film/kjellokken-plakat.jpg" alt="Veien forbi Snerle i Vågå, 1880-åra"><svg viewBox="0 0 66 66" aria-hidden="true"><circle cx="33" cy="33" r="32" fill="rgba(20,14,8,.72)" stroke="#fff" stroke-width="2"/><path d="M26 20l22 13-22 13z" fill="#fff"/></svg><span class="t">Se filmen om navnet Kjelløkken<span class="b">Til Roger · 1 min 51 s, med lyd</span></span></a>
+<a class="knapp les" href="app.html">Bla i hele slekta</a>
+<p class="adr">599 personer, 46 historier og 25 gårder. Trykk på et navn for å se hvordan vi vet det.</p>
+
 <h2 class="seksjon">Gaven som PDF</h2>
 <p>Hilsenen og slektstreet slik de ble gitt på julaften.</p>
 <a class="pdf" href="pdf/pakke-1-hilsen.pdf"><span class="t">Pakke 1: Hilsenen</span><span class="b">Én side, A3 · 2 MB</span></a><a class="pdf" href="pdf/pakke-2-slektstreet.pdf"><span class="t">Pakke 2: Slektstreet</span><span class="b">Viften og hele treet, to sider A3 · 1 MB</span></a>
 
 <h2 class="seksjon">Bare for familien</h2>
-<p>Hele trekkspillet slik det er på papir, og alle kildene bak. Disse to er låst, for her er det sider fra bygdebøker og aviser og opplysninger om levende folk. Passordet får du av Markus.</p>
+<p>Hele trekkspillet slik det er på papir, og alle kildene bak. Disse to er låst, for i dem er det sider fra bygdebøker og aviser og opplysninger om levende folk. Passordet får du av Markus.</p>
 <a class="pdf" href="laast/trekkspillet.pdf"><span class="t">Trekkspillet, papirutgaven</span><span class="b">23 sider, med alle bildene · 9 MB</span></a><a class="pdf" href="laast/kildearkivet.pdf"><span class="t">Kildearkivet</span><span class="b">102 sider fra bygdebøker, kirkebøker og aviser · 25 MB</span></a>
 
 <footer>Bildet øverst: veien langs Otta mellom Åsøren og Snerle i Vågå, 1880-åra, der Kjelløkken-navnet kommer fra. Foto: Axel Lindahl, Nasjonalbiblioteket.</footer>
